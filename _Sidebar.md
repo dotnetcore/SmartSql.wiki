@@ -1,6 +1,6 @@
  - [简介](https://github.com/Ahoo-Wang/SmartSql/wiki/SmartSql)
  - 配置
-   - SmartSqlConfig
+   - [SmartSqlConfig](https://github.com/Ahoo-Wang/SmartSql/wiki/Config/SmartSql)
    - SmartSqlMap
    - SmartSqlLog
    - XML Schema File
