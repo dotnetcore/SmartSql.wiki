@@ -1,4 +1,4 @@
- - 简介
+ - [简介](https://github.com/Ahoo-Wang/SmartSql/wiki/SmartSql)
  - 配置
    - SmartSqlConfig
    - SmartSqlMap
