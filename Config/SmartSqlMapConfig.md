@@ -31,7 +31,7 @@
 | 属性 | 取值 | 说明 |
 | ------------- |:-------------:| -----:|
 | Name | string | 名称 |
-| ParameterPrefix | string | 参数前缀（SqlServer:**@** | MySQL:**?** |Oracle:**:**） |
+| ParameterPrefix | string | 参数前缀(SqlServer `@` , MySQL `?` , Oracle `:`) |
 | Type | string | 类型 |
 ## Write
 | 属性 | 取值 | 说明 |
