@@ -1,4 +1,3 @@
-# SmartSql
 ## 0. Why ?
  - MyBatis.Net 不再更新维护。
  - 拥抱 跨平台、.NET Core，是时候了。 
