@@ -3,7 +3,7 @@
    - [SmartSqlConfig](https://github.com/Ahoo-Wang/SmartSql/wiki/SmartSqlMapConfig)
    - [SmartSqlMap](https://github.com/Ahoo-Wang/SmartSql/wiki/SmartSqlMap)
    - [SmartSqlLog](https://github.com/Ahoo-Wang/SmartSql/wiki/SmartSqlLog)
-   - XML Schema File
+   - [XML Schema File](https://github.com/Ahoo-Wang/SmartSql/wiki/XMLSchema)
  - 常规
    - 读
    - 写
